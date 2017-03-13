@@ -1,0 +1,1 @@
+Welcome to the TriviaGame wiki! In this game app I will be presenting interview questions for US citizenship process. I hope this will be important for those of you who will take the test in the future.
